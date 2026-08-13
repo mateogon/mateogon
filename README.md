@@ -1,31 +1,33 @@
-# Hi there, I'm Mateo 👋
-I'm a **Software Engineer** and **Full Stack Developer** working on building dynamic applications with **React**, **Node.js**, and **Python**, and exploring **AI models** for creative projects.
+# Hi, I'm Mateo 👋
 
-### 🔭 What I'm currently working on
-- 🛠️ Building developer tooling and VS Code extensions to optimize workflows (like `context-consolidator`).
-- 🎧 Creating intelligent Text-to-Speech (TTS) and audiobook generation pipelines (like `pdf-narrator`).
-- 💻 Delivering full-stack web solutions and dynamic applications for freelance clients.
+I'm a software engineer based in Santiago, Chile. I build AI-enabled products, full-stack systems, and local-first tools that turn complex workflows into dependable software.
 
-### 🛠️ Languages & Tools
-<p align="left">
-  <img src="https://img.shields.io/badge/-Python-05122A?style=flat&logo=python" alt="Python" />
-  <img src="https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/-TypeScript-05122A?style=flat&logo=typescript" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/-React-05122A?style=flat&logo=react" alt="React" />
-  <img src="https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=node.js" alt="Node.js" />
-</p>
+My work sits at the intersection of production AI, developer tooling, reading technology, workflow automation, and evidence-backed reverse engineering.
 
-### ⭐ Featured Projects
-- **[pdf-narrator](https://github.com/mateogon/pdf-narrator)**: An intelligent pipeline to convert PDFs and EPUBs into audiobooks, featuring text extraction and TTS optimized for low-resource systems.
-- **[Cadence](https://github.com/mateogon/Cadence)**: An immersive reading pipeline moving from EPUB to audiobook with synchronized reader playback.
-- **[context-consolidator](https://github.com/mateogon/context-consolidator)**: A VS Code extension I built and use daily to quickly copy and consolidate multiple files into seamless context blocks for LLM prompting.
-- **[LLM Utility Suite](https://github.com/mateogon/code-consolidator)**: Custom Python tools like `code-consolidator` and `EpubSummarizer` designed to streamline code and text extraction for efficient LLM interactions.
+## What I'm working on
 
-### 📊 GitHub Stats
-<p align="left">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=mateogon&layout=compact&theme=tokyonight&hide=html" alt="Top Languages" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mateogon&theme=tokyonight" alt="GitHub Streak" />
-</p>
+- **Reliable AI workflows** — agents, automation, data integrations, observability, and end-to-end validation.
+- **Reading and speech tools** — offline TTS, e-reader integrations, synchronized reading, and private knowledge workflows.
+- **Agent tooling** — MCP servers, Codex skills, and provenance-aware systems for research and development.
+- **Reverse engineering and simulation** — reconstructing stateful software as deterministic, testable systems.
 
-### 📫 Connect with me:
-[![Linkedin](https://img.shields.io/badge/-mateogon-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/mateo-gonzalez-arrigorriaga-666092265/)
+## How I build
+
+I care about explicit ownership, simple contracts, realistic validation, and evidence that survives the jump from source code to runtime. I prefer improving the component that owns a problem over adding another abstraction, and I favor local-first, privacy-conscious designs when they fit.
+
+## Selected public projects
+
+- **[BOOX Supertonic TTS](https://github.com/mateogon/boox-supertonic-tts)** — an offline Android TTS engine for BOOX NeoReader, with English and Spanish support and on-device validation.
+- **[YouTube Transcript Copier](https://github.com/mateogon/youtube-transcript-copier)** — a dependency-free Chrome extension that copies timestamped transcripts from one or multiple videos without an API key or backend.
+- **[Local TTS Reader](https://github.com/mateogon/local-tts-reader)** — a macOS selected-text reader with a native Swift player and local speech models.
+- **[KOReader NotebookLM](https://github.com/mateogon/koreader-notebooklm)** — an experimental KOReader integration for asking questions about a book while reading on Kindle and other e-readers.
+- **[Cadence](https://github.com/mateogon/Cadence)** — an EPUB-to-audiobook pipeline with synchronized reader playback.
+- **[Context Consolidator](https://github.com/mateogon/context-consolidator)** — a VS Code extension that turns selected project files into structured context for LLM-assisted development.
+
+## Tools I reach for
+
+I work mainly with **TypeScript/JavaScript** and **Python**, and use **Rust**, **Kotlin**, **Swift**, and **Lua** when the system calls for them. My projects span web applications, APIs, browser extensions, Android and macOS tooling, MCP, and workflow automation.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/mateo-gonzalez-arrigorriaga-666092265/)
