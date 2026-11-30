@@ -1,33 +1,17 @@
 # Hi, I'm Mateo 👋
 
-I'm a software engineer based in Santiago, Chile. I build AI-enabled products, full-stack systems, and local-first tools that turn complex workflows into dependable software.
+I'm a software engineer in Santiago, Chile. I build AI workflows and full-stack applications, and I make tools for reading and software development.
 
-My work sits at the intersection of production AI, developer tooling, reading technology, workflow automation, and evidence-backed reverse engineering.
+I've been experimenting with tools for immersive reading: audiobook generation, reading apps for e-ink devices, and spoiler-free book illustrations generated with AI.
 
-## What I'm working on
+I also experiment with game automation: building bots, reverse engineering game mechanics, and using realistic simulations to find better strategies.
 
-- **Reliable AI workflows** — agents, automation, data integrations, observability, and end-to-end validation.
-- **Reading and speech tools** — offline TTS, e-reader integrations, synchronized reading, and private knowledge workflows.
-- **Agent tooling** — MCP servers, Codex skills, and provenance-aware systems for research and development.
-- **Reverse engineering and simulation** — reconstructing stateful software as deterministic, testable systems.
+## Selected projects
 
-## How I build
-
-I care about explicit ownership, simple contracts, realistic validation, and evidence that survives the jump from source code to runtime. I prefer improving the component that owns a problem over adding another abstraction, and I favor local-first, privacy-conscious designs when they fit.
-
-## Selected public projects
-
-- **[BOOX Supertonic TTS](https://github.com/mateogon/boox-supertonic-tts)** — an offline Android TTS engine for BOOX NeoReader, with English and Spanish support and on-device validation.
-- **[YouTube Transcript Copier](https://github.com/mateogon/youtube-transcript-copier)** — a dependency-free Chrome extension that copies timestamped transcripts from one or multiple videos without an API key or backend.
-- **[Local TTS Reader](https://github.com/mateogon/local-tts-reader)** — a macOS selected-text reader with a native Swift player and local speech models.
-- **[KOReader NotebookLM](https://github.com/mateogon/koreader-notebooklm)** — an experimental KOReader integration for asking questions about a book while reading on Kindle and other e-readers.
-- **[Cadence](https://github.com/mateogon/Cadence)** — an EPUB-to-audiobook pipeline with synchronized reader playback.
-- **[Context Consolidator](https://github.com/mateogon/context-consolidator)** — a VS Code extension that turns selected project files into structured context for LLM-assisted development.
-
-## Tools I reach for
-
-I work mainly with **TypeScript/JavaScript** and **Python**, and use **Rust**, **Kotlin**, **Swift**, and **Lua** when the system calls for them. My projects span web applications, APIs, browser extensions, Android and macOS tooling, MCP, and workflow automation.
-
-## Connect
+- [Cadence](https://github.com/mateogon/Cadence): turns EPUBs into audiobooks that play in sync with the text.
+- [pdf-narrator](https://github.com/mateogon/pdf-narrator): converts PDFs and EPUBs into audiobooks, including on lower-powered machines.
+- [BOOX Supertonic TTS](https://github.com/mateogon/boox-supertonic-tts): offline text-to-speech for BOOX NeoReader in English and Spanish.
+- [YouTube Transcript Copier](https://github.com/mateogon/youtube-transcript-copier): copies timestamped transcripts from one or more YouTube tabs without an API key or backend.
+- [Context Consolidator](https://github.com/mateogon/context-consolidator): a VS Code extension that combines selected project files into context for coding agents.
 
 [LinkedIn](https://www.linkedin.com/in/mateo-gonzalez-arrigorriaga-666092265/)
