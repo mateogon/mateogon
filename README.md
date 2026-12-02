@@ -30,6 +30,8 @@ I also experiment with game automation: building bots, reverse engineering game 
 
 ## GitHub stats
 
+![Profile views](https://komarev.com/ghpvc/?username=mateogon&style=flat-square&color=29465B)
+
 <a href="https://github.com/stats-organization/github-stats-extended">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=mateogon&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true">
